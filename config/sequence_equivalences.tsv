@@ -1,0 +1,3 @@
+annotation	source_name	source_chr	source_start	source_end	source_strand	target_name	target_chr	target_start	target_end	target_strand
+miRNA-like	svtRNA1-3dup	5	140726212	140726230	+	svtRNA1-1e	5	140711339	140711357	+
+Total	svtRNA1-3dup	5	140726212	140726230	+	svtRNA1-1c	5	140711339	140711357	+
