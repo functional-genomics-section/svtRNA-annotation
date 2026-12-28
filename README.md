@@ -99,10 +99,6 @@ Use `annotations/miRNA_like.gff3` or `annotations/Total.gff3` directly, or merge
 
 The annotation command accepts explicit prediction files or a directory of predictions. The study-specific wrapper `workflows/run_annotation.sh` defines the input grouping and nomenclature used for the two catalogs (see `config/discovery_inputs.tsv`); it requires independently supplied files matching that configuration. These file names document the workflow and are not a list of downloadable files in this repository. For new discovery data, use the general annotation commands above and omit the study-specific name maps. The length intervals are inclusive.
 
-## Quantification and downstream analysis
-
-See [workflow instructions](docs/workflow.md) for external input requirements, commands, combined annotations, quantification and numerical analysis. See [mapping sensitivity](docs/mapping_sensitivity.md) for the whole-genome remapping and canonical precursor comparison.
-
 ## Manuscript figures
 
 The [manuscript figure scripts](manuscript_figures/README.md) document the code used to generate the study figures and supporting mapping comparisons. They use the study-specific cohorts, fragment identifiers and plotting settings. They are provided for transparency and can be rerun given compatible inputs. The annotation, quantification and numerical analyses do not depend on running the R scripts.
